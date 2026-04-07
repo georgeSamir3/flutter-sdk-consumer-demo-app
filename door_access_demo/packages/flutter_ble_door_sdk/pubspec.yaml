@@ -1,0 +1,22 @@
+name: flutter_ble_door_sdk
+description: Flutter BLE door SDK with parity to RN core flow.
+version: 0.1.0
+homepage: https://example.com/flutter-ble-door-sdk
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_reactive_ble: ^5.4.0
+  crypto: ^3.0.5
+  collection: ^1.18.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:

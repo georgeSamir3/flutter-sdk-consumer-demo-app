@@ -44,7 +44,6 @@ class ReactiveBLEAdapter implements BLEAdapter {
 
   @override
   Future<void> disconnect(String deviceId) async {
-    await _ble.disconnectDevice(id: deviceId);
     final sub = _connectionSubs.remove(deviceId);
     await sub?.cancel();
   }
